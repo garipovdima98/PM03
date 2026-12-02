@@ -6,7 +6,7 @@ using System.Windows.Forms;
 
 namespace ПриложениеЗаметок
 {
-    public partial class LoginForm : Form
+    public partial class LoginForm : Form 
     {
         string строкаПодключения;
 
