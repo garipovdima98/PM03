@@ -5,7 +5,7 @@ using System.IO;
 using System.Text;
 using System.Windows.Forms;
 
-namespace ПриложениеЗаметок2
+namespace ПриложениеЗаметок2 
 {
     public partial class MainForm : Form
     {
